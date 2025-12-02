@@ -1,0 +1,51 @@
+{
+    "channelName": "worldwidevideos07",
+    "ownerName": "Gavy",
+    "description": "Worldwidevideos07 is a vlog and lifestyle YouTube channel by Gavy, sharing daily life, travel experiences, UAE content, entertaining vlogs, and real moments from India to UAE journey.",
+    "profileImage": "/images/profile.jpg",
+    "subscriberCount": "1.14K+",
+    "totalVideos": 463,
+    "categories": [
+      "Vlogs",
+      "Daily Life",
+      "UAE Lifestyle",
+      "Travel",
+      "Funny Moments",
+      "Room Vlogs",
+      "India to UAE Journey"
+    ],
+    "socialLinks": {
+      "youtube": "https://youtube.com/@worldwidevideos07",
+      "instagram": "https://instagram.com/gavy_huni_07"
+    },
+    "featuredVideos": [
+      {
+        "title": "Room fun volg part one",
+        "thumbnail": "/images/video1.jpg",
+        "url": "https://www.youtube.com/watch?v=<id>",
+        "views": "11 views",
+        "posted": "6 days ago"
+      },
+      {
+        "title": "Hanging Garden in UAE",
+        "thumbnail": "/images/video2.jpg",
+        "url": "https://www.youtube.com/watch?v=<id>",
+        "views": "33 views",
+        "posted": "5 months ago"
+      },
+      {
+        "title": "INDIA TO UAE VIDEO",
+        "thumbnail": "/images/video3.jpg",
+        "url": "https://www.youtube.com/watch?v=<id>",
+        "views": "180 views",
+        "posted": "5 months ago"
+      }
+    ],
+    "branding": {
+      "themeColor": "#000000",
+      "accentColor": "#ff0000",
+      "style": "Minimal, Bold, Premium",
+      "font": "Poppins"
+    }
+  }
+  
